@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
+!build.spec
+tesseract_portable/
+PDFAutoRotate_portable.zip
+*.log
+config.json
